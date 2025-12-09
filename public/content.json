@@ -1,0 +1,29 @@
+    {
+    "theme": {
+        "primaryColor": "#4F46E5",
+        "secondaryColor": "#818CF8",
+        "backgroundColor": "#F9FAFB",
+        "textColor": "#1F2937"
+    },
+    "sections": [
+        {
+        "type": "hero",
+        "title": "Hi, I'm Dharmasastha",
+        "subtitle": "Software Developer (.NET, MySQL)",
+        "buttons": ["Download Resume", "Contact Me"]
+        },
+        {
+        "type": "skills",
+        "title": "Skills",
+        "items": ["C#", ".NET 8", "MySQL", "Redis", "NPOI", "API Integration"]
+        },
+        {
+        "type": "projects",
+        "title": "Projects",
+        "items": [
+            { "name": "Hospital ERP API", "desc": "Dynamic SP filters + JWT + Redis cache" },
+            { "name": "IB Automation", "desc": "Bonds automation for business needs" }
+        ]
+        }
+    ]
+    }
