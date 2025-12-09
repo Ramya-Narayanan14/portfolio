@@ -376,7 +376,7 @@ const content = {
       "social": [
         { "name": "GitHub", "icon": "github", "url": "https://github.com/YOUR_GITHUB" },
         { "name": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/ramya-n-14r/" },
-        { "name": "Email", "icon": "mail", "url": "mailto:ramya.analyst14@gmail.com" },
+        { "name": "ramya.analyst14@gmail.com", "icon": "mail", "url": "mailto:ramya.analyst14@gmail.com" },
         { "name": "8110903430", "icon": "phone", "url": "" },
       ]
     }
