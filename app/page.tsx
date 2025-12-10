@@ -442,7 +442,16 @@ const content = {
   ]
 };
 
-
+const downloadResume = () => {
+  // Replace with the actual URL of your resume file (can be local in /public folder)
+  const resumeUrl = '/N_Ramya_Analyst.pdf';
+  const link = document.createElement('a');
+  link.href = resumeUrl;
+  link.download = 'N_Ramya_Analyst.pdf'; // filename for download
+  document.body.appendChild(link);
+  link.click();
+  document.body.removeChild(link);
+};
 // Hero Component
 // Hero Component
 function Hero({ data }) {
@@ -464,12 +473,12 @@ function Hero({ data }) {
           <div className="hero-buttons">
             {data.buttons.map((btn, i) => (
               <button 
-                key={i} 
-                className={i === 0 ? 'btn-primary' : 'btn-secondary'}
-                onClick={i === 1 ? scrollToContact : undefined}
-              >
-                {btn}
-              </button>
+  key={i} 
+  className={i === 0 ? 'btn-primary' : 'btn-secondary'}
+  onClick={i === 0 ? downloadResume : i === 1 ? scrollToContact : undefined}
+>
+  {btn}
+</button>
             ))}
           </div>
         </div>
