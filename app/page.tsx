@@ -259,7 +259,58 @@ const projectDetails = {
       { label: "Reports Published", value: "200+ / mo" },
       { label: "Analyst Productivity", value: "85%" }
     ]
-  }
+  },"Equity Research & Market Data Operations": {
+  "title": "Equity Research & Market Data Operations",
+  "description": "Comprehensive role involving equity research, global derivatives data management, real-time market monitoring, and analytical reporting.",
+  
+  "features": [
+    {
+      "title": "Global Exchange Coverage",
+      "description": "Managed derivatives data for exchanges across the US, Europe, Asia-Pacific, Middle East, and Africa ensuring complete coverage of futures, options, and exchange-listed contracts."
+    },
+    {
+      "title": "Market Data Research & Collection",
+      "description": "Collected and maintained contract specifications, trading hours, session details, market holidays, auction windows, and settlement procedures aligned with exchange updates."
+    },
+    {
+      "title": "Real-Time Market Monitoring",
+      "description": "Tracked exchange circulars and notices to capture new listings, expiry changes, trading schedule adjustments, and regulatory updates, ensuring timely internal system updates."
+    },
+    {
+      "title": "New Contract Onboarding",
+      "description": "Researched newly introduced derivatives, gathered required data, validated information, and published into internal databases with zero coverage gaps."
+    },
+    {
+      "title": "Daily Data Quality Checks",
+      "description": "Performed daily validation of global market datasets, identified inconsistencies, coordinated fixes, and ensured delivery of high-quality, error-free data."
+    },
+    {
+      "title": "Market & Financial Analysis",
+      "description": "Conducted equity, commodity, and derivative research; monitored earnings, filings, and news; applied quantitative and qualitative techniques to deliver insights."
+    },
+    {
+      "title": "Research Deliverables",
+      "description": "Prepared market commentary, trend analyses, and investment outlook reports for internal teams and clients."
+    }
+  ],
+
+  "technologies": [
+    "Python",
+    "SQL Server",
+    "Power BI",
+    "Excel",
+    "Market Data Platforms",
+    "Database Management"
+  ],
+
+  "metrics": [
+    // { "label": "Global Exchanges Covered", "value": "50+ Regions" },
+    // { "label": "Daily Data Processes", "value": "1000+ Contracts Validated" },
+    // { "label": "New Contracts Onboarded", "value": "Hundreds Annually" },
+    // { "label": "Research Outputs", "value": "Market Reports & Insights Delivered Regularly" }
+  ]
+}
+
 };
 
 // Content data
@@ -301,7 +352,9 @@ const content = {
     {
       "type": "skills",
       "title": "Technical Skills",
-      "items": ["Excel", "Python", "MySQL", "Power BI","Data Analysis", "Report Writing", "Market Research"]
+      "items": ["Excel", "Python", "MySQL", "Power BI","Data Analysis", "Report Writing", "Market Research",
+        "Power Pivot",
+"VLOOKUP","Xlookup","Hlookups","Match Index","VBA Excel"]
     },{
       "type": "certificates",
       "title": "Certifications",
@@ -357,16 +410,22 @@ const content = {
       "type": "projects",
       "title": "Featured Projects",
       "items": [
-        { 
-          "name": "Market Insights Platform", 
-          "desc": "Aggregated financial datasets and created dashboards for investment decisions",
-          "tech": ["Python", "SQL", "Power BI"]
-        },
-        { 
-          "name": "Equity Research Portal", 
-          "desc": "Automated research reports and managed company profiles for portfolio analysis",
-          "tech": ["Python", "SQL Server", "Excel"]
+        // { 
+        //   "name": "Market Insights Platform", 
+        //   "desc": "Aggregated financial datasets and created dashboards for investment decisions",
+        //   "tech": ["Python", "SQL", "Power BI"]
+        // },
+        {
+"name": "Equity Research & Market Data Operations",
+  "desc": "Managed global exchange data, performed equity/derivative research, and built automated research workflows.",
+  "tech": ["Python", "SQL Server", "Power BI", "Excel"],
         }
+        //,
+        // { 
+        //   "name": "Equity Research Portal", 
+        //   "desc": "Automated research reports and managed company profiles for portfolio analysis",
+        //   "tech": ["Python", "SQL Server", "Excel"]
+        // }
       ]
     },
     {
@@ -374,7 +433,7 @@ const content = {
       "title": "Get In Touch",
       "subtitle": "I'm always open to discussing research projects or collaboration opportunities.",
       "social": [
-        { "name": "GitHub", "icon": "github", "url": "https://github.com/YOUR_GITHUB" },
+        { "name": "GitHub", "icon": "github", "url": "https://github.com/Ramya-Narayanan14" },
         { "name": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/ramya-n-14r/" },
         { "name": "ramya.analyst14@gmail.com", "icon": "mail", "url": "mailto:ramya.analyst14@gmail.com" },
         { "name": "8110903430", "icon": "phone", "url": "" },
